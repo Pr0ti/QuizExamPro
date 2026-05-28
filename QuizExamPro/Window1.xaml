@@ -1,0 +1,56 @@
+﻿<Window x:Class="QuizExamPro.Window1"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Wybór liczby pytań"
+        Height="160"
+        Width="360"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize">
+
+    <Grid Margin="10">
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="Auto"/>
+        </Grid.ColumnDefinitions>
+
+        <StackPanel Grid.Column="0" VerticalAlignment="Center">
+
+            <TextBlock
+                Text="Ile pytań chcesz w teście?"
+                Margin="0,0,0,8"
+                FontSize="14"/>
+
+            <TextBox
+                x:Name="NumberOfAnswers"
+                Width="100"
+                Height="28"
+                Text="10"
+                HorizontalAlignment="Left"/>
+
+        </StackPanel>
+
+        <StackPanel Grid.Column="1"
+                    Orientation="Vertical"
+                    VerticalAlignment="Center"
+                    Margin="12,0,0,0">
+
+            <Button
+                Width="80"
+                Height="30"
+                Margin="0,0,0,6"
+                Click="Ok_Click">
+                OK
+            </Button>
+
+            <Button
+                Width="80"
+                Height="30"
+                Click="Cancel_Click">
+                Anuluj
+            </Button>
+
+        </StackPanel>
+
+    </Grid>
+</Window>
